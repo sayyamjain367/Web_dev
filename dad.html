@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sayyam S Jain | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#1f2937;
+}
+
+/* Professional Navbar */
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:75px;
+    background:#ffffff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    box-shadow:0 4px 20px rgba(0,0,0,0.08);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#2563eb;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#334155;
+    font-weight:600;
+    padding:10px 16px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    background:#2563eb;
+    color:white;
+}
+
+.menu-btn{
+    display:none;
+    font-size:30px;
+    color:#2563eb;
+    cursor:pointer;
+}
+
+/* Hero Section */
+#home{
+    min-height:100vh;
+    background:linear-gradient(135deg,#dbeafe,#eff6ff);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:100px 20px;
+}
+
+#home h1{
+    font-size:4rem;
+    color:#2563eb;
+}
+
+#home h2{
+    margin:15px 0;
+    color:#475569;
+}
+
+#home p{
+    max-width:700px;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.btn{
+    margin-top:25px;
+    padding:14px 30px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+/* Sections */
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.2rem;
+    margin-bottom:40px;
+    color:#2563eb;
+}
+
+.about p,
+.education p,
+.contact p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.9;
+}
+
+/* Skills */
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    font-weight:600;
+}
+
+/* Cards */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+ul{
+    list-style:none;
+}
+
+ul li{
+    margin:12px 0;
+}
+
+/* Footer */
+footer{
+    background:#ffffff;
+    text-align:center;
+    padding:25px;
+    color:#64748b;
+    border-top:1px solid #e2e8f0;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .navbar{
+        padding:0 20px;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .nav-links{
+        position:absolute;
+        top:75px;
+        left:0;
+        width:100%;
+        background:white;
+        flex-direction:column;
+        text-align:center;
+        display:none;
+        padding:20px 0;
+        box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    #home h1{
+        font-size:2.5rem;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Sayyam Jain</div>
+
+```
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+</ul>
+```
+
+</nav>
+
+<section id="home">
+    <h1>Welcome Sayyam Jain</h1>
+    <h2>Computer Science Student | Aspiring Software Developer</h2>
+
+```
+<p>
+    Passionate about software development, web technologies, and problem solving.
+    Building innovative projects and continuously improving technical skills.
+</p>
+
+<a href="#" class="btn">Download Resume</a>
+```
+
+</section>
+
+<section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+
+```
+<p>
+    I am a Computer Science student passionate about software development,
+    web technologies, and problem solving. I enjoy building innovative
+    projects and continuously improving my technical skills.
+</p>
+```
+
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+
+```
+<div class="skills">
+    <div class="skill">C</div>
+    <div class="skill">C++</div>
+    <div class="skill">Python</div>
+    <div class="skill">Problem Solving</div>
+    <div class="skill">HTML Basics</div>
+</div>
+```
+
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+
+```
+<div class="card-container">
+    <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>Responsive website showcasing profile, projects, skills and certifications.</p>
+    </div>
+
+    <div class="card">
+        <h3>Student Management System</h3>
+        <p>Application developed for managing student information efficiently.</p>
+    </div>
+
+    <div class="card">
+        <h3>IoT Smart Monitoring System</h3>
+        <p>Arduino-based smart monitoring project using sensors and real-time data.</p>
+    </div>
+</div>
+```
+
+</section>
+
+<section id="certifications">
+    <h2 class="section-title">Certifications</h2>
+
+```
+<div class="card">
+    <ul>
+        <li>✔ Web Development Certification</li>
+        <li>✔ Python Programming Certification</li>
+        <li>✔ IoT Fundamentals Certification</li>
+        <li>✔ Internship Completion Certificates</li>
+    </ul>
+</div>
+```
+
+</section>
+
+<section id="education" class="education">
+    <h2 class="section-title">Education</h2>
+
+```
+<p>
+    <strong>Bachelor of Computer Science (BCS)</strong><br><br>
+    Currently pursuing undergraduate studies with interests in Software Development,
+    Programming, Web Technologies and Problem Solving.
+</p>
+```
+
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+```
+ <p>📧 jainsayyam367@gmail.com</p>
+    <p>📱 +91 7806915507</p>
+    <p>📍 Tamil Nadu, India</p>
+    <p>🔗 linkedin.com/in/sayyam-jain</p>
+
+</section>
+
+<footer>
+    <p>© 2026 Sayyam S Jain | Personal Portfolio Website</p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
